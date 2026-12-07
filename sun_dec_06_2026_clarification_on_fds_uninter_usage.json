@@ -1,0 +1,37 @@
+{
+  "currentUserLogin": "cleyton99",
+  "threadUrl": "https://github.com/copilot/c/67c07bcc-3a62-45a5-b188-d601c0228bcc",
+  "threadName": "Clarification on fds.uninter usage",
+  "messages": [
+    {
+      "id": "root",
+      "role": "user",
+      "createdAt": "",
+      "threadID": "",
+      "references": null
+    },
+    {
+      "id": "91bc9003-d454-4334-adb0-6de0c6cf6c8b",
+      "parentMessageID": "root",
+      "role": "user",
+      "content": "fds.uninter",
+      "createdAt": "2026-12-07T00:22:18.061Z",
+      "threadID": "67c07bcc-3a62-45a5-b188-d601c0228bcc",
+      "references": [],
+      "skillExecutions": []
+    },
+    {
+      "id": "ed2101aa-4aab-4b5c-829b-8632d553a09a",
+      "parentMessageID": "91bc9003-d454-4334-adb0-6de0c6cf6c8b",
+      "intent": "conversation",
+      "role": "assistant",
+      "model": "mai-code-2-flash",
+      "content": "Could you clarify what you’d like me to do with “fds.uninter”? For example, is this a URL, a repository, or a file?",
+      "createdAt": "2026-12-07T00:22:20.470664537Z",
+      "threadID": "67c07bcc-3a62-45a5-b188-d601c0228bcc",
+      "references": [],
+      "skillExecutions": []
+    }
+  ],
+  "files": {}
+}
